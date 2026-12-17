@@ -68,11 +68,11 @@ func main() {
 }
 EOF
 
-# Generate input.txt
-touch "$DAY_DIR/input.txt"
+# # Generate input.txt
+# touch "$DAY_DIR/input.txt"
 
-# Generate example.txt
-touch "$DAY_DIR/example.txt"
+# # Generate example.txt
+# touch "$DAY_DIR/example.txt"
 
 # Generate main_test.go
 cat > "$DAY_DIR/main_test.go" <<'EOF'
