@@ -33,38 +33,32 @@ package main
 
 import (
     "fmt"
-    "strings"
 
     "github.com/roblesd/aoc26/internal/aoc"
 )
 
-func solvePart1(input string) int {
-    lines := strings.Split(strings.TrimSpace(input), "\\n")
-
-    result := 0
-
+func solvePart1(lines []string) int {
     for _, line := range lines {
         // Solution
         _ = line
     }
 
-    return result
+    return 0
 }
 
-func solvePart2(input string) int {
+func solvePart2(lines []string) int {
     return 0
 }
 
 func main() {
-    input, err := aoc.ReadInput("${DAY_DIR}/input.txt")
+    lines, err := aoc.ReadLines("${DAY_DIR}/input.txt")
     if err != nil {
         panic(err)
     }
 
-    data := string(input)
 
-    fmt.Println("Part 1:", solvePart1(data))
-    fmt.Println("Part 2:", solvePart2(data))
+    fmt.Println("Part 1:", solvePart1(lines))
+    fmt.Println("Part 2:", solvePart2(lines))
 }
 EOF
 
@@ -81,7 +75,7 @@ package main
 import "testing"
 
 func TestPart1(t *testing.T) {
-    input := ``
+    input := []string{}
     got := solvePart1(input)
     want := 0
 
@@ -91,7 +85,7 @@ func TestPart1(t *testing.T) {
 }
 
 func TestPart2(t *testing.T) {
-    input := ``
+    input := []string{}
     got := solvePart2(input)
     want := 0
 
